@@ -1,6 +1,4 @@
-Enclosed will be the Boris Bikes User Stories as defined in the challenge (see README.md for more details), the objects and methods within those stories and the basic communication between those Objects and Messages;
-
-**User Stories **
+**User Stories**
 
 _As a person,_
 _So that I can use a bike,_
