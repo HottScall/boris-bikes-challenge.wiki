@@ -25,4 +25,6 @@ working_bike?
 ## Object & Message Communication
 
 Bike    <—— working?  ——> true/false
+
+
 DockingStation <—— release_bike ——> a Bike
