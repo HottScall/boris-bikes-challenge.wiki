@@ -10,6 +10,7 @@ _I'd like docking stations not to release bikes when there are none available._
 **Objects** 
 
 member_of_public (customer)
+
 docking_station 
 
 **Messages**
