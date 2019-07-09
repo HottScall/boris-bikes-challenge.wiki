@@ -1,4 +1,4 @@
-**User Stories**
+# User Stories
 
 _As a person,_
 _So that I can use a bike,_
@@ -8,16 +8,21 @@ _As a person,_
 _So that I can use a good bike,_
 _I'd like to see if a bike is working_
 
-**Objects & Messages **
+## Objects & Messages
 
-Objects				Messages 
+**Objects**			
 
 Person 								
-DockingStation 			release_bike
-Bike				working_bike?
+DockingStation 			
+Bike	
+
+**Messages** 
+
+release_bike			
+working_bike?
 
 
-**Object & Message Communication **
+## Object & Message Communication
 
 Bike    <—— working?  ——> true/false
 DockingStation <—— release_bike ——> a Bike
