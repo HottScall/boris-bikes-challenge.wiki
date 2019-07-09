@@ -22,6 +22,6 @@ bike
 docking_station_full
 
 
-**Object & Messages Communication**
+## Object & Messages Communication
 
 bike <---- docking_station_full ----> docking_station 
