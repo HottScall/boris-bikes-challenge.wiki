@@ -21,7 +21,7 @@ customer
 
 bike 
 
-**Messages **
+**Messages**
 
 docking_station_full
 
